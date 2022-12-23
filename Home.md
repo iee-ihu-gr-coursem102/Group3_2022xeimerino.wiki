@@ -1,4 +1,4 @@
->**Καλώς ήρθατε στο e-vaseis**
+# **Καλώς ήρθατε στο e-vaseis**
 <picture>
   <img src="https://raw.githubusercontent.com/iee-ihu-gr-coursem102/Group3_2022xeimerino/main/Vaseis%20App/Mockups/Home.png">
 </picture>
