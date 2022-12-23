@@ -1,1 +1,1 @@
-### [1st Meeting 21/11/2022](https://github.com/iee-ihu-gr-coursem102/Group3_2022xeimerino/wiki/1st-Meeting-21-11-2022)
+### [1st Meeting 16/11/2022](https://github.com/iee-ihu-gr-coursem102/Group3_2022xeimerino/wiki/1st-Meeting-16-11-2022)
